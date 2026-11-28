@@ -18,6 +18,7 @@
     "src",
     "e2e",
     "*.ts",
+    ".storybook",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
