@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "skills": {
+    "react-architecture": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-architecture/SKILL.md",
+      "computedHash": "cddc10bb766083258a788164016471703d0f7ec91fca51c5dc94ef8e5e06475b"
+    },
+    "react-components": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-components/SKILL.md",
+      "computedHash": "8fcf22559d669724ab21e79de8601c3a612e269f3baec59edced4cd7e270102a"
+    },
+    "react-conventions": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-conventions/SKILL.md",
+      "computedHash": "bd87b0864268cbd3306b02e2273d3f52b63b3104327ce854f97ca68fb236dda4"
+    },
+    "react-fullstack": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-fullstack/SKILL.md",
+      "computedHash": "f9f75464fb4c1bf6c57eb597b5562a2a3fa7a79e711bf969d9d8ef9bb5829d53"
+    },
+    "react-performance": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-performance/SKILL.md",
+      "computedHash": "b462b48a7feb56681869498d3242265f4e59123a4fc1d613bab0d9c8a9010a24"
+    },
+    "react-project-setup": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-project-setup/SKILL.md",
+      "computedHash": "b5a19d94da6549afa7c25eff7b9cd5090bd6a2a2a7ea423001c5d10542c0d0f3"
+    },
+    "react-state-data": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-state-data/SKILL.md",
+      "computedHash": "808faa452095a6c36fb56309e740d514bf544f62bc84a94b41663ab5d11c89fe"
+    },
+    "react-testing": {
+      "source": "phhien203/react-skills",
+      "commit": "0201ddd3cff8d9a401dec52029ac0efa54407508",
+      "sourceType": "github",
+      "skillPath": "skills/react-testing/SKILL.md",
+      "computedHash": "8dc69e5d4aa40811a72ec97e3e8afcefe43eb2917a9f6b3eb78ae2805b76f3c2"
+    },
+    "setup-sandcastle": {
+      "source": "phhien203/software-kitchen",
+      "commit": "c947b216b68d5f60c2561d8b588eb1bf91d93016",
+      "sourceType": "github",
+      "skillPath": "skills/setup-sandcastle/SKILL.md",
+      "computedHash": "4ee1804676333afd493eb57fd92e069bdd23c6fc1fe782da66fc68e45d2efc50"
+    }
+  }
+}
