@@ -9,9 +9,13 @@
     "start": "next start",
     "test": "vp test",
     "e2e": "playwright test",
-    "e2e:install": "playwright install --with-deps chromium"
+    "e2e:install": "playwright install --with-deps chromium",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
+    "@radix-ui/react-dropdown-menu": "catalog:",
+    "@radix-ui/react-tabs": "catalog:",
     "clsx": "catalog:",
     "next": "catalog:",
     "react": "catalog:",
@@ -22,7 +26,13 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "catalog:",
+    "@fontsource/poppins": "catalog:",
     "@playwright/test": "catalog:",
+    "@storybook/addon-a11y": "catalog:",
+    "@storybook/addon-designs": "catalog:",
+    "@storybook/addon-docs": "catalog:",
+    "@storybook/addon-vitest": "catalog:",
+    "@storybook/nextjs-vite": "catalog:",
     "@tailwindcss/postcss": "catalog:",
     "@tailwindcss/vite": "catalog:",
     "@testing-library/dom": "catalog:",
@@ -36,9 +46,13 @@
     "babel-plugin-react-compiler": "catalog:",
     "jsdom": "catalog:",
     "playwright": "catalog:",
+    "react-docgen": "catalog:",
+    "storybook": "catalog:",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
+    "vite": "catalog:",
     "vite-plus": "catalog:",
+    "vitest": "catalog:",
     "vitest-browser-react": "catalog:"
   }
 }

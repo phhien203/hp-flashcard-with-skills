@@ -9,6 +9,7 @@ const generated = [
   '**/.output/**',
   '**/.next/**',
   '**/.vitest/**',
+  '**/storybook-static/**',
   '**/routeTree.gen.ts',
   '**/next-env.d.ts',
   '**/mockServiceWorker.js',
@@ -247,6 +248,7 @@ export default defineConfig({
         files: [
           '**/*.config.{ts,js,mjs}',
           '**/*.stories.tsx',
+          '**/.storybook/**/*.{ts,tsx}',
           '**/app/**/{page,layout,template,loading,error,global-error,not-found,default,route}.tsx',
           '**/src/proxy.ts',
           'lint/**',
