@@ -1,0 +1,14 @@
+{
+  // Type-checks the vendored Sandcastle agent scripts against the published
+  // @ai-hero/sandcastle package. Run: pnpm sandcastle:typecheck
+  // Scripts run through tsx, which accepts extensionless relative imports,
+  // hence bundler resolution (from the base config).
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    // Upstream code is not written for this flag; keep it unmodified.
+    "exactOptionalPropertyTypes": false,
+    "types": ["node"]
+  },
+  "include": ["agent-workflows/**/*.ts"]
+}

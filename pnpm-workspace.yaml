@@ -6,10 +6,12 @@ catalogMode: strict
 savePrefix: ''
 
 catalog:
+  '@ai-hero/sandcastle': 0.14.1
   '@axe-core/playwright': 4.14.1
   '@commitlint/cli': 21.2.4
   '@commitlint/config-conventional': 21.2.4
   '@playwright/test': 1.65.1
+  '@standard-schema/spec': 1.1.0
   '@tailwindcss/postcss': 4.3.5
   '@tailwindcss/vite': 4.3.5
   '@tanstack/eslint-plugin-query': 5.108.4
@@ -34,6 +36,7 @@ catalog:
   server-only: 0.0.1
   tailwind-merge: 3.7.1
   tailwindcss: 4.3.5
+  tsx: 4.23.15
   typescript: 7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vite-plus: 1.8.0
@@ -46,3 +49,8 @@ peerDependencyRules:
     - vite
   allowedVersions:
     vite: '*'
+
+# esbuild (via tsx) ships its binary as an optional dependency; its
+# postinstall is only a verification step, so it is not allowed to run.
+allowBuilds:
+  esbuild: false

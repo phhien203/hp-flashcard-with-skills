@@ -15,6 +15,9 @@ const generated = [
   // Installed agent skills (vendored, not app code)
   '.agents/**',
   '.claude/**',
+  // Sandcastle agent scripts, vendored from upstream in its own style
+  // (type-checked by `pnpm sandcastle:typecheck`)
+  '.sandcastle/**',
 ]
 
 export default defineConfig({
@@ -254,6 +257,15 @@ export default defineConfig({
           'import/no-anonymous-default-export': 'off',
           'react/only-export-components': 'off',
           'unicorn/filename-case': 'off',
+        },
+      },
+      {
+        // Repo CLI scripts (e.g. sandcastle-labels.mjs) use kebab-case names and
+        // print to the console by design.
+        files: ['scripts/**'],
+        rules: {
+          'unicorn/filename-case': 'off',
+          'no-console': 'off',
         },
       },
       {
