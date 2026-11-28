@@ -22,6 +22,13 @@
       "skillPath": "skills/clerk-setup/SKILL.md",
       "computedHash": "cc1735ea082f7fed9a14bae11ed89650e42f5b34d21b05c34f048b67852d064c"
     },
+    "clerk-testing": {
+      "source": "clerk/skills",
+      "commit": "0a5a49e6fe3d57c34d307a17e0f711ccd63fb409",
+      "sourceType": "github",
+      "skillPath": "skills/clerk-testing/SKILL.md",
+      "computedHash": "f1eb34182c114b18d16f66117f8ad0eba9a1ed3c226b984c6a82ff09c8c02fef"
+    },
     "component-docs": {
       "source": "storybookjs/storybook",
       "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
@@ -175,6 +182,13 @@
       "sourceType": "github",
       "skillPath": "code/lib/claude-plugin/skills/test-stories/SKILL.md",
       "computedHash": "eaef98166ba3cc644e5bc6c90a9ab0dfd2c3490c339dee992789123aa50ad203"
+    },
+    "turso-cloud": {
+      "source": "tursodatabase/agent-skills",
+      "commit": "34ced52fd1bd32e802622126e299cfa886d68441",
+      "sourceType": "github",
+      "skillPath": "skills/turso-cloud/SKILL.md",
+      "computedHash": "f8f4c26dd49551b1459694580b2a16d157b5d7edb8b0a8779282ee71ed93080d"
     },
     "ui-review": {
       "source": "storybookjs/storybook",
