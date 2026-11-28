@@ -22,6 +22,13 @@
       "skillPath": "skills/clerk-setup/SKILL.md",
       "computedHash": "cc1735ea082f7fed9a14bae11ed89650e42f5b34d21b05c34f048b67852d064c"
     },
+    "component-docs": {
+      "source": "storybookjs/storybook",
+      "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "sourceType": "github",
+      "skillPath": "code/lib/claude-plugin/skills/component-docs/SKILL.md",
+      "computedHash": "9023298e1534c5dfc4d807c87374645dc9da4975424ef2caac55222407cd1797"
+    },
     "drizzle-orm-patterns": {
       "source": "giuseppe-trisciuoglio/developer-kit",
       "commit": "fe73fb33a09ee6562eeec7415a3f9a3bcf795177",
@@ -120,6 +127,20 @@
       "skillPath": "skills/shadcn/SKILL.md",
       "computedHash": "388962d16c7a4f13aaeee0d8f128e50a87df8553d42ef7988c39c0e1c74a40e8"
     },
+    "storybook-init": {
+      "source": "storybookjs/storybook",
+      "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "sourceType": "github",
+      "skillPath": "code/lib/claude-plugin/skills/storybook-init/SKILL.md",
+      "computedHash": "5f69de886d5f079f02d3f111b8fe91f2497110d127d190c47f19ad235feaa42a"
+    },
+    "storybook-setup": {
+      "source": "storybookjs/storybook",
+      "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "sourceType": "github",
+      "skillPath": "code/lib/claude-plugin/skills/storybook-setup/SKILL.md",
+      "computedHash": "a7d19d80e3362781a5c39a2c45eca1eda5d5d0947fd18b831a79c62759a55586"
+    },
     "tailwind-design-system": {
       "source": "wshobson/agents",
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
@@ -147,6 +168,27 @@
       "sourceType": "github",
       "skillPath": "plugins/tanstack-router/skills/tanstack-router/SKILL.md",
       "computedHash": "0dc04f63713e7f4eb62add3aa2188abc5c5e2652b246e3e839197fa27a196dbb"
+    },
+    "test-stories": {
+      "source": "storybookjs/storybook",
+      "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "sourceType": "github",
+      "skillPath": "code/lib/claude-plugin/skills/test-stories/SKILL.md",
+      "computedHash": "eaef98166ba3cc644e5bc6c90a9ab0dfd2c3490c339dee992789123aa50ad203"
+    },
+    "ui-review": {
+      "source": "storybookjs/storybook",
+      "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "sourceType": "github",
+      "skillPath": "code/lib/claude-plugin/skills/ui-review/SKILL.md",
+      "computedHash": "a591f65c32c897543f3f3514ea049df1ac88c0db98d2c2a810b713e0a1a69afd"
+    },
+    "write-stories": {
+      "source": "storybookjs/storybook",
+      "commit": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "sourceType": "github",
+      "skillPath": "code/lib/claude-plugin/skills/write-stories/SKILL.md",
+      "computedHash": "1d4296b4ca4d9c26efa1672cf150c075ef86222c913749b4843e97d1da200a90"
     }
   }
 }
